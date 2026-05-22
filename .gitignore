@@ -1,0 +1,39 @@
+# Maven
+target/
+*.class
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+
+# Eclipse / NetBeans
+.project
+.classpath
+.settings/
+bin/
+nb-configuration.xml
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local secrets - never commit a real .env
+.env
+
+# Node / Vite frontend
+node_modules/
+dist/
+.vite/
+
+# Local tooling settings
+.claude/settings.local.json
